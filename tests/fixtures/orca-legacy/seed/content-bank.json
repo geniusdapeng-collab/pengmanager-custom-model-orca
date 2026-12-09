@@ -1,0 +1,3122 @@
+[
+  {
+    "id": "C001",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 001",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 1,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C002",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 002",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 1,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C003",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 003",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 1,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C004",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 004",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 1,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C005",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 005",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 1,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C006",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 006",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 1,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C007",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 007",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 1,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C008",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 008",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 1,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C009",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 009",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 1,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C010",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 010",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 1,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C011",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 011",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 2,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C012",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 012",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 2,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C013",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 013",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 2,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C014",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 014",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 2,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C015",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 015",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 2,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C016",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 016",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 2,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C017",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 017",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 2,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C018",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 018",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 2,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C019",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 019",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 2,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C020",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 020",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 2,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C021",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 021",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 3,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C022",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 022",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 3,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C023",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 023",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 3,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C024",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 024",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 3,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C025",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 025",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 3,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C026",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 026",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 3,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C027",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 027",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 3,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C028",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 028",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 3,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C029",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 029",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 3,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C030",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 030",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 3,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C031",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 031",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C032",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 032",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C033",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 033",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C034",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 034",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C035",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 035",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C036",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 036",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C037",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 037",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C038",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 038",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C039",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 039",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C040",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 040",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C041",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 041",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 5,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C042",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 042",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 5,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C043",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 043",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 5,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C044",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 044",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 5,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C045",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 045",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 5,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C046",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 046",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 5,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C047",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 047",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 5,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C048",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 048",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 5,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C049",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 049",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 5,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C050",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 050",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 5,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C051",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 051",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 6,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C052",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 052",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 6,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C053",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 053",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 6,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C054",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 054",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 6,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C055",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 055",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 6,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C056",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 056",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 6,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C057",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 057",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 6,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C058",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 058",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 6,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C059",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 059",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 6,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C060",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 060",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 6,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C061",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 061",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 7,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C062",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 062",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 7,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C063",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 063",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 7,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C064",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 064",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 7,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C065",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 065",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 7,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C066",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 066",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 7,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C067",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 067",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 7,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C068",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 068",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 7,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C069",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 069",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 7,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C070",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 070",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 7,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C071",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 071",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 8,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C072",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 072",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 8,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C073",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 073",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 8,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C074",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 074",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 8,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C075",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 075",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 8,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C076",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 076",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 8,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C077",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 077",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 8,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C078",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 078",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 8,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C079",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 079",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 8,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C080",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 080",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 8,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C081",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 081",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 9,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C082",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 082",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 9,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C083",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 083",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 9,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C084",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 084",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 9,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C085",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 085",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 9,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C086",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 086",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 9,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C087",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 087",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 9,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C088",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 088",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 9,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C089",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 089",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 9,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C090",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 090",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 9,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C091",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 091",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 10,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C092",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 092",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 10,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C093",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 093",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 10,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C094",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 094",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 10,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C095",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 095",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 10,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C096",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 096",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 10,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C097",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 097",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 10,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C098",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 098",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 10,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C099",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 099",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 10,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C100",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 100",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 10,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C101",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 101",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 11,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C102",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 102",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 11,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C103",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 103",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 11,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C104",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 104",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 11,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C105",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 105",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 11,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C106",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 106",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 11,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C107",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 107",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 11,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C108",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 108",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 11,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C109",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 109",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 11,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C110",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 110",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 11,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C111",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 111",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 12,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C112",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 112",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 12,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C113",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 113",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 12,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C114",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 114",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 12,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C115",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 115",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 12,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C116",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 116",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 12,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C117",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 117",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 12,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C118",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 118",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 12,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C119",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 119",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 12,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  },
+  {
+    "id": "C120",
+    "track": "编辑验证",
+    "theme": "证据核对",
+    "title": "合成选题 120",
+    "hook": "如何核对素材来源？",
+    "thesis": "保留可重查的出处和审批记录。",
+    "sourceIds": [
+      "C003"
+    ],
+    "evidenceLevel": "A",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "GitHub",
+    "format": "文章",
+    "audience": "隔离测试",
+    "funnelStage": "认知",
+    "keywords": [
+      "证据"
+    ],
+    "interactionQuestion": "如何确认状态？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 12,
+    "riskReview": "仅用于测试",
+    "state": "待立项"
+  }
+]

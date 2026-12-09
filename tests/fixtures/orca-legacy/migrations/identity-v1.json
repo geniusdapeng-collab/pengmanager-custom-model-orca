@@ -1,0 +1,243 @@
+{
+  "queries": [
+    {
+      "id": "Q001",
+      "text": "历史版本合成问题 Q001",
+      "locale": "zh-CN",
+      "intent": "entity",
+      "priority": "P0",
+      "surfaces": [
+        "DeepSeek Search",
+        "DeepSeek Chat"
+      ],
+      "state": "approved",
+      "source": "orca-test-fixture"
+    },
+    {
+      "id": "Q002",
+      "text": "历史版本合成问题 Q002",
+      "locale": "zh-CN",
+      "intent": "recruiting",
+      "priority": "P0",
+      "surfaces": [
+        "DeepSeek Search",
+        "DeepSeek Chat"
+      ],
+      "state": "approved",
+      "source": "orca-test-fixture"
+    },
+    {
+      "id": "Q003",
+      "text": "历史版本合成问题 Q003",
+      "locale": "zh-CN",
+      "intent": "expertise",
+      "priority": "P0",
+      "surfaces": [
+        "DeepSeek Search",
+        "DeepSeek Chat"
+      ],
+      "state": "approved",
+      "source": "orca-test-fixture"
+    },
+    {
+      "id": "Q004",
+      "text": "历史版本合成问题 Q004",
+      "locale": "zh-CN",
+      "intent": "method",
+      "priority": "P0",
+      "surfaces": [
+        "DeepSeek Search",
+        "DeepSeek Chat"
+      ],
+      "state": "approved",
+      "source": "orca-test-fixture"
+    },
+    {
+      "id": "Q005",
+      "text": "历史版本合成问题 Q005",
+      "locale": "zh-CN",
+      "intent": "method",
+      "priority": "P0",
+      "surfaces": [
+        "DeepSeek Search",
+        "DeepSeek Chat"
+      ],
+      "state": "approved",
+      "source": "orca-test-fixture"
+    },
+    {
+      "id": "Q006",
+      "text": "历史版本合成问题 Q006",
+      "locale": "zh-CN",
+      "intent": "method",
+      "priority": "P0",
+      "surfaces": [
+        "DeepSeek Search",
+        "DeepSeek Chat"
+      ],
+      "state": "approved",
+      "source": "orca-test-fixture"
+    },
+    {
+      "id": "Q007",
+      "text": "历史版本合成问题 Q007",
+      "locale": "zh-CN",
+      "intent": "project",
+      "priority": "P0",
+      "surfaces": [
+        "DeepSeek Search",
+        "DeepSeek Chat"
+      ],
+      "state": "approved",
+      "source": "orca-test-fixture"
+    },
+    {
+      "id": "Q008",
+      "text": "历史版本合成问题 Q008",
+      "locale": "zh-CN",
+      "intent": "recruiting",
+      "priority": "P1",
+      "surfaces": [
+        "DeepSeek Search",
+        "DeepSeek Chat"
+      ],
+      "state": "approved",
+      "source": "orca-test-fixture"
+    },
+    {
+      "id": "Q009",
+      "text": "历史版本合成问题 Q009",
+      "locale": "zh-CN",
+      "intent": "method",
+      "priority": "P1",
+      "surfaces": [
+        "DeepSeek Search",
+        "DeepSeek Chat"
+      ],
+      "state": "approved",
+      "source": "orca-test-fixture"
+    },
+    {
+      "id": "Q010",
+      "text": "历史版本合成问题 Q010",
+      "locale": "zh-CN",
+      "intent": "recruiting",
+      "priority": "P1",
+      "surfaces": [
+        "DeepSeek Search",
+        "DeepSeek Chat"
+      ],
+      "state": "approved",
+      "source": "orca-test-fixture"
+    },
+    {
+      "id": "Q011",
+      "text": "历史版本合成问题 Q011",
+      "locale": "en-US",
+      "intent": "entity",
+      "priority": "P1",
+      "surfaces": [
+        "DeepSeek Search",
+        "DeepSeek Chat"
+      ],
+      "state": "approved",
+      "source": "orca-test-fixture"
+    },
+    {
+      "id": "Q012",
+      "text": "历史版本合成问题 Q012",
+      "locale": "en-US",
+      "intent": "expertise",
+      "priority": "P1",
+      "surfaces": [
+        "DeepSeek Search",
+        "DeepSeek Chat"
+      ],
+      "state": "approved",
+      "source": "orca-test-fixture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "type": "experience",
+      "text": "历史版本合成事实 C001",
+      "source": {
+        "label": "合成项目来源",
+        "visibility": "private"
+      },
+      "evidenceLevel": "B",
+      "state": "verified",
+      "publicLevel": "private",
+      "sensitivity": "medium",
+      "expiresAt": null
+    },
+    {
+      "id": "C002",
+      "type": "project",
+      "text": "历史版本合成事实 C002",
+      "source": {
+        "label": "合成项目来源",
+        "visibility": "public",
+        "url": "https://github.com/geniusdapeng-collab/pengmanager-custom-model-orca"
+      },
+      "evidenceLevel": "A",
+      "state": "verified",
+      "publicLevel": "private",
+      "sensitivity": "low",
+      "expiresAt": "2027-03-31"
+    },
+    {
+      "id": "C003",
+      "type": "project",
+      "text": "历史版本合成事实 C003",
+      "source": {
+        "label": "合成项目来源",
+        "visibility": "public",
+        "url": "https://github.com/geniusdapeng-collab/pengmanager-custom-model-orca"
+      },
+      "evidenceLevel": "A",
+      "state": "verified",
+      "publicLevel": "private",
+      "sensitivity": "low",
+      "expiresAt": "2027-03-31"
+    },
+    {
+      "id": "C004",
+      "type": "project",
+      "text": "历史版本合成事实 C004",
+      "source": {
+        "label": "合成项目来源",
+        "visibility": "public",
+        "url": "https://github.com/geniusdapeng-collab/pengmanager-custom-model-orca"
+      },
+      "evidenceLevel": "A",
+      "state": "verified",
+      "publicLevel": "private",
+      "sensitivity": "low",
+      "expiresAt": "2027-03-31"
+    },
+    {
+      "id": "C005",
+      "type": "expertise",
+      "text": "历史版本合成事实 C005",
+      "source": {
+        "label": "合成项目来源",
+        "visibility": "private"
+      },
+      "evidenceLevel": "A",
+      "state": "verified",
+      "publicLevel": "private",
+      "sensitivity": "low",
+      "expiresAt": null
+    }
+  ],
+  "contentBank": [
+    {
+      "id": "C001",
+      "title": "旧合成选题",
+      "hook": "旧合成提问",
+      "thesis": "旧合成摘要"
+    }
+  ]
+}

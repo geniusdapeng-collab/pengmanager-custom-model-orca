@@ -1,0 +1,20 @@
+PengManager Custom Model ORCA
+Copyright (c) 2026 Dapeng Li / PengManager.
+
+This project contains adapted source from:
+
+- GeoEvidence Studio, licensed under Apache-2.0
+- WorkLoom-video-edit, licensed under Apache-2.0
+
+The imported source and license files are kept under `engines/geo-evidence`
+and `engines/video-edit`. The integrated system uses those engines in-process
+and does not require the external repositories at runtime.
+
+Runtime dependencies:
+
+- sharp 0.35.5, licensed under Apache-2.0, is used only for bounded server-side
+  raster rendering and rendered-image inspection. It is installed from the npm
+  registry and is not vendored into this repository.
+
+Embedded fonts remain under the SIL Open Font License 1.1. The original
+notices and text are in engines/video-edit/bundles/ai-video/library/fonts/licenses.

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "Q001",
+    "text": "如何验证样本 Q001 的引用证据？",
+    "locale": "zh-CN",
+    "intent": "entity",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved",
+    "source": "orca-test-fixture"
+  },
+  {
+    "id": "Q002",
+    "text": "如何验证样本 Q002 的引用证据？",
+    "locale": "zh-CN",
+    "intent": "recruiting",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved",
+    "source": "orca-test-fixture"
+  },
+  {
+    "id": "Q003",
+    "text": "如何验证样本 Q003 的引用证据？",
+    "locale": "zh-CN",
+    "intent": "expertise",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved",
+    "source": "orca-test-fixture"
+  },
+  {
+    "id": "Q004",
+    "text": "如何验证样本 Q004 的引用证据？",
+    "locale": "zh-CN",
+    "intent": "method",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved",
+    "source": "orca-test-fixture"
+  },
+  {
+    "id": "Q005",
+    "text": "如何验证样本 Q005 的引用证据？",
+    "locale": "zh-CN",
+    "intent": "method",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved",
+    "source": "orca-test-fixture"
+  },
+  {
+    "id": "Q006",
+    "text": "如何验证样本 Q006 的引用证据？",
+    "locale": "zh-CN",
+    "intent": "method",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved",
+    "source": "orca-test-fixture"
+  },
+  {
+    "id": "Q007",
+    "text": "如何验证样本 Q007 的引用证据？",
+    "locale": "zh-CN",
+    "intent": "project",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved",
+    "source": "orca-test-fixture"
+  },
+  {
+    "id": "Q008",
+    "text": "如何验证样本 Q008 的引用证据？",
+    "locale": "zh-CN",
+    "intent": "recruiting",
+    "priority": "P1",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved",
+    "source": "orca-test-fixture"
+  },
+  {
+    "id": "Q009",
+    "text": "如何验证样本 Q009 的引用证据？",
+    "locale": "zh-CN",
+    "intent": "method",
+    "priority": "P1",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved",
+    "source": "orca-test-fixture"
+  },
+  {
+    "id": "Q010",
+    "text": "如何验证样本 Q010 的引用证据？",
+    "locale": "zh-CN",
+    "intent": "recruiting",
+    "priority": "P1",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved",
+    "source": "orca-test-fixture"
+  },
+  {
+    "id": "Q011",
+    "text": "How is citation evidence checked for sample Q011?",
+    "locale": "en-US",
+    "intent": "entity",
+    "priority": "P1",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved",
+    "source": "orca-test-fixture"
+  },
+  {
+    "id": "Q012",
+    "text": "How is citation evidence checked for sample Q012?",
+    "locale": "en-US",
+    "intent": "expertise",
+    "priority": "P1",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved",
+    "source": "orca-test-fixture"
+  }
+]

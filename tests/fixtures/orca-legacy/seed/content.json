@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CNT-001",
+    "title": "合成编辑草稿 CNT-001",
+    "contentType": "article",
+    "claimIds": [
+      "C003",
+      "C005"
+    ],
+    "body": "用于验证审阅、审批和持久化的示例文本。",
+    "status": "draft",
+    "version": 1,
+    "platforms": [
+      "微信公众号",
+      "知乎",
+      "掘金"
+    ],
+    "owner": "PengManager",
+    "opinion": "保留可核对的输入和输出。",
+    "createdAt": "2026-10-18T10:00:00.000Z"
+  },
+  {
+    "id": "CNT-002",
+    "title": "合成编辑草稿 CNT-002",
+    "contentType": "article",
+    "claimIds": [
+      "C001",
+      "C002"
+    ],
+    "body": "用于验证审阅、审批和持久化的示例文本。",
+    "status": "draft",
+    "version": 1,
+    "platforms": [
+      "微信公众号",
+      "脉脉",
+      "LinkedIn"
+    ],
+    "owner": "PengManager",
+    "opinion": "保留可核对的输入和输出。",
+    "createdAt": "2026-10-18T10:10:00.000Z"
+  },
+  {
+    "id": "CNT-003",
+    "title": "合成编辑草稿 CNT-003",
+    "contentType": "article",
+    "claimIds": [
+      "C003",
+      "C005"
+    ],
+    "body": "用于验证审阅、审批和持久化的示例文本。",
+    "status": "draft",
+    "version": 1,
+    "platforms": [
+      "知乎",
+      "小红书",
+      "Medium"
+    ],
+    "owner": "PengManager",
+    "opinion": "保留可核对的输入和输出。",
+    "createdAt": "2026-10-18T10:20:00.000Z"
+  }
+]

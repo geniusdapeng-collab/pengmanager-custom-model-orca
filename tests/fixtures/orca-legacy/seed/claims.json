@@ -1,0 +1,75 @@
+[
+  {
+    "id": "C001",
+    "type": "experience",
+    "text": "合成事实 C001：测试项目使用带版本号的输入和可核对的输出。",
+    "source": {
+      "label": "合成项目来源",
+      "visibility": "private"
+    },
+    "evidenceLevel": "B",
+    "state": "verified",
+    "publicLevel": "private",
+    "sensitivity": "medium",
+    "expiresAt": null
+  },
+  {
+    "id": "C002",
+    "type": "project",
+    "text": "合成事实 C002：测试项目使用带版本号的输入和可核对的输出。",
+    "source": {
+      "label": "合成项目来源",
+      "visibility": "public",
+      "url": "https://github.com/geniusdapeng-collab/pengmanager-custom-model-orca"
+    },
+    "evidenceLevel": "A",
+    "state": "verified",
+    "publicLevel": "private",
+    "sensitivity": "low",
+    "expiresAt": "2027-03-31"
+  },
+  {
+    "id": "C003",
+    "type": "project",
+    "text": "合成事实 C003：测试项目使用带版本号的输入和可核对的输出。",
+    "source": {
+      "label": "合成项目来源",
+      "visibility": "public",
+      "url": "https://github.com/geniusdapeng-collab/pengmanager-custom-model-orca"
+    },
+    "evidenceLevel": "A",
+    "state": "verified",
+    "publicLevel": "private",
+    "sensitivity": "low",
+    "expiresAt": "2027-03-31"
+  },
+  {
+    "id": "C004",
+    "type": "project",
+    "text": "合成事实 C004：测试项目使用带版本号的输入和可核对的输出。",
+    "source": {
+      "label": "合成项目来源",
+      "visibility": "public",
+      "url": "https://github.com/geniusdapeng-collab/pengmanager-custom-model-orca"
+    },
+    "evidenceLevel": "A",
+    "state": "verified",
+    "publicLevel": "private",
+    "sensitivity": "low",
+    "expiresAt": "2027-03-31"
+  },
+  {
+    "id": "C005",
+    "type": "expertise",
+    "text": "合成事实 C005：测试项目使用带版本号的输入和可核对的输出。",
+    "source": {
+      "label": "合成项目来源",
+      "visibility": "private"
+    },
+    "evidenceLevel": "A",
+    "state": "verified",
+    "publicLevel": "private",
+    "sensitivity": "low",
+    "expiresAt": null
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "pengmanager.video-local-assets/v1",
+  "sourceRepository": "geniusdapeng-collab/WorkLoom-video-edit",
+  "sourceCommit": "a544ab8b068790bfb14b7977efc81b33897fc9de",
+  "scope": "public-embedded-asset-integrity",
+  "workloomActivationGranted": false,
+  "assetCount": 464,
+  "digest": "85c3631ed7fedb9968703ff9e074050e07af8838d9b1cda3747acbb610e6c330",
+  "omittedAssetCountsByGroup": {
+    "library": 183
+  }
+}
