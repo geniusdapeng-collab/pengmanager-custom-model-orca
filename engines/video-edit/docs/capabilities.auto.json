@@ -5,7 +5,7 @@
  "repository": "workloom-ai/WorkLoom-video-edit",
  "displayName": "WorkLoom 视频AI剪辑系统（实验车道）",
  "description": "企业获客与内容运营工作系统：工作台、行业包声明、内容生产工位与共享治理组件。",
- "generatedAt": "2026-10-30T05:04:24.143Z",
+ "generatedAt": "2026-12-14T07:47:19.746Z",
  "evidenceNotice": "本导览检查 manifest、脚本和文件入口。目录可发现、实际可调用、结果已验证分别记录；缺少同提交独立运行证据时后两项为未验证。岗位、技能与管线数是声明资产数，不是生产实测通过数。",
  "bundleDeclarations": [
   {
@@ -174,12 +174,7 @@
   "service-front-b-pc.html",
   "service-front-c.html"
  ],
- "shots": [
-  "mobile-b-3001.png",
-  "mobile-c-3002.png",
-  "pc-3000.png",
-  "shell-guest.png"
- ],
+ "shots": [],
  "groups": [
   {
    "icon": "🖥",
@@ -1043,26 +1038,6 @@
       "mock/README.md"
      ],
      "id": "cap:52b56afc7640184f",
-     "availability": {
-      "discoverable": true,
-      "callable": "unverified",
-      "verified": "unverified",
-      "environment": null,
-      "lastSuccess": null,
-      "evidence": null,
-      "reason": "仅目录与入口元数据；没有对应运行证据"
-     }
-    },
-    {
-     "name": "历史能力导览 PPT",
-     "how": "docs/capability-tour.pptx",
-     "desc": "历史参考资产；其中旧文案和截图需要独立更新，不作为当前实现证明",
-     "sourcePaths": [
-      "docs/demo",
-      "skills/official",
-      "mock/README.md"
-     ],
-     "id": "cap:4578f06063c6da92",
      "availability": {
       "discoverable": true,
       "callable": "unverified",

@@ -1,7 +1,7 @@
 # WorkLoom 视频AI剪辑系统（实验车道） · 代码与能力入口导览
 
 > 企业获客与内容运营工作系统：工作台、行业包声明、内容生产工位与共享治理组件。
-> 本文件由 [generate-capabilities.mjs](../scripts/generate-capabilities.mjs) 自动生成（2026-10-30）。请修改生成器或事实输入后重新生成，不手改本文件。
+> 本文件由 [generate-capabilities.mjs](../scripts/generate-capabilities.mjs) 自动生成（2026-12-14）。请修改生成器或事实输入后重新生成，不手改本文件。
 > 本导览检查 manifest、脚本和文件入口。目录可发现、实际可调用、结果已验证分别记录；缺少同提交独立运行证据时后两项为未验证。岗位、技能与管线数是声明资产数，不是生产实测通过数。
 > 产品身份：`workloom-ai-video-edit`；默认包：`geo-growth`；仓库：[workloom-ai/WorkLoom-video-edit](https://cnb.cool/workloom-ai/WorkLoom-video-edit)。
 
@@ -27,7 +27,7 @@
 
 岗位文件的 `preset_key` 去重得到 **97 个不同标识**；这是本仓声明去重计数，实际依赖装配和同名权威归属以主包 `composition.presetOwners` 与 [装配器](../packages/base/bundles/assembly.ts) 为准。
 
-## 代码与资产入口（43 项）
+## 代码与资产入口（42 项）
 
 ### 🖥 三端应用入口
 
@@ -125,7 +125,6 @@
 | **静态演示原型 ×12** | 按 HTML 文件枚举；历史原型不作为当前 React 页面证明 | docs/demo/index.html | 是 | 未验证 | 未验证 |
 | **官网静态页面** | 网站素材；文字和截图需按当前代码复核 | apps/site/index.html | 是 | 未验证 | 未验证 |
 | **official 技能目录 ×9** | 按目录枚举；与 Bundle 技能声明计数不同，也不等于真实执行器数量 | skills/official/ | 是 | 未验证 | 未验证 |
-| **历史能力导览 PPT** | 历史参考资产；其中旧文案和截图需要独立更新，不作为当前实现证明 | docs/capability-tour.pptx | 是 | 未验证 | 未验证 |
 | **模拟数据说明** | 种子、模拟提供器与演示身份；真实数据和生产模式单独配置 | mock/README.md | 是 | 未验证 | 未验证 |
 
 ## 🧭 下一步
