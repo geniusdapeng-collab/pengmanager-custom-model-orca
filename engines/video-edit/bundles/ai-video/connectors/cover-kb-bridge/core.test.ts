@@ -204,13 +204,8 @@ describe("封面知识库：检索与配方", () => {
 });
 
 describe("账号档案：解析与归一", () => {
-  const text = [
-    "account_id: synthetic-creator",
-    "account_type: 人设IP号",
-    "hook_bias:",
-    "  - question",
-    "  - contrast",
-  ].join("\n");
+  // Public editions exclude private account records.
+  const text = "account_id: test\naccount_type: ip\nhook_bias: [question, contrast]\n";
 
   it("零依赖迷你解析器与仓库 yaml 包结果等价（同一份档案）", () => {
     expect(parseAccountProfileYaml(text)).toEqual(YAML.parse(text));
@@ -232,5 +227,19 @@ describe("账号档案：解析与归一", () => {
     expect(drifted.hookBias).toEqual(["question"]);
     expect(drifted.notes.join(" ")).toContain("养生号");
     expect(drifted.notes.join(" ")).toContain("震惊式");
+  });
+});
+
+describe("文化题材与无题材匹配", () => {
+  it("区分诗词、一般生活描述和明确的 Vlog", () => {
+    expect(inferTheme(kb, "记录诗词中的山水")?.theme).toBe("文化诗词");
+    expect(inferTheme(kb, "记录乡村生活")).toBeNull();
+    expect(inferTheme(kb, "我的日常 Vlog")?.theme).toContain("Vlog");
+    const known = enrichCoverHints(kb, { platformId: "bilibili", theme: "文化诗词", platformOnlyOnMiss: true });
+    expect(known.hints.join(" ")).toContain("文化诗词");
+    expect(known.trace[1]?.kbId).toBe("THEME-001");
+    const neutral = enrichCoverHints(kb, { platformId: "bilibili", platformOnlyOnMiss: true });
+    expect(neutral.trace).toHaveLength(1);
+    expect(neutral.trace[0]?.kbId).toBe("PLAT-005");
   });
 });
