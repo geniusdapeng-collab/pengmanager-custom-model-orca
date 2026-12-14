@@ -8559,7 +8559,8 @@
     {
       "path": "packages/base/model-router/assets/README.md",
       "mode": "100644",
-      "targetSha256": "bb027d6a3fdf35cbcad2050bf754a2cb637d6c916c1ecfde8634dfa65f0b4c1d"
+      "targetSha256": "88b076fb345fbb57f9855b83df551b104e8e527556ce13a9db427a7df9124ca9",
+      "targetBytes": 1234
     },
     {
       "path": "packages/base/model-router/assets/deepseek-v4-tokenizer.json",
@@ -8669,12 +8670,14 @@
     {
       "path": "packages/base/model-router/token-budget.test.ts",
       "mode": "100644",
-      "targetSha256": "04ce5b4e9479ec25fb9b351c91121a106e79c8d3c0cf89f649e02d21d7a14515"
+      "targetSha256": "e1703a709fe949c83a36caf925ff580c663be936f374a7768d60e0457e112ee1",
+      "targetBytes": 5076
     },
     {
       "path": "packages/base/model-router/token-budget.ts",
       "mode": "100644",
-      "targetSha256": "da1298f16877b36def65b6e580a318213bf7314a33ec1f840115282b5402f64a"
+      "targetSha256": "2d0a3b02233e59a2f1c9d5a1f73840164b99a993d92b0c6f74429c3e85739051",
+      "targetBytes": 3970
     },
     {
       "path": "packages/base/night-shift/candidates.ts",
@@ -16569,19 +16572,22 @@
       "targetSha256": "3d342d8b173dbe3f20c43ea73f4171f61b5bca045a2791ff07afc4a05fb5aac6"
     },
     {
-      "path": "packages/base/model-router/assets/deepseek-v4.1-1017.LICENSE",
+      "path": "packages/base/model-router/assets/deepseek-v4.1-1214.LICENSE",
       "mode": "100644",
-      "targetSha256": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7"
+      "targetSha256": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7",
+      "bytes": 1064
     },
     {
       "path": "packages/base/model-router/deepseek-window.d.mts",
       "mode": "100644",
-      "targetSha256": "2ac1a990a4fd88a3903fdd6663a0017a1c7d34a29c245a5de7f5d24993b3e69b"
+      "targetSha256": "4210bab2b8248b685c882bf53325ee15da231618329b59eca50960aa716eb5cd",
+      "targetBytes": 953
     },
     {
       "path": "packages/base/model-router/deepseek-window.mjs",
       "mode": "100644",
-      "targetSha256": "f12eb903c96151028eccd8bb425d5defe43bd876665a48fd42961d5f0a581970"
+      "targetSha256": "2cbcf239b72a989cc87911829d48a69e1cd8091d2f32c6c79aa7426e48d32b4c",
+      "targetBytes": 12536
     },
     {
       "path": "packages/db/migrations/0061_video_pipeline_operations.sql",
@@ -16998,5 +17004,6 @@
       "mode": "100644",
       "targetSha256": "e76a0ba6a05b8c38f6a9443b79c930f828a738ac825380ba344e4fc36bd7a625"
     }
-  ]
+  ],
+  "targetOwnedFileCount": 145
 }
