@@ -10974,7 +10974,7 @@
     {
       "path": "packages/video-studio/src/requirement-authority.test.ts",
       "mode": "100644",
-      "targetSha256": "3e372c980c48979db13d4a43120a9bc8062968ed58fd8e0986cc6ad9a7105376"
+      "targetSha256": "4daf968f8dabdc24d4cb077583c8a3e09c540438b6e49d39b9877d703d2955be"
     },
     {
       "path": "packages/video-studio/src/requirement-authority.ts",
